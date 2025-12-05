@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quán nước Hương vị mỗi ngày</title>
+    <link rel="stylesheet" href="css/style.css">
+<style>
+.product img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Giữ tỉ lệ, cắt nếu cần */
+    border-radius: 10px;
+}
+/* Logo đầu trang */
+header .logo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%; /* Bo tròn logo (nếu muốn vuông thì bỏ dòng này) */
+    margin-bottom: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+        <header class="header-container">
+    <div class="header-left">
+        <img src="images/logo.png" alt="Logo quán nước" class="logo">
+        <h1>Hương vị mỗi ngày</h1>
+
+        <!-- 🔎 Thanh tìm kiếm sát logo và tiêu đề -->
+        <input 
+            type="text" 
+            id="search-box" 
+            placeholder="Tìm tên đồ uống..." 
+            class="search-bar"
+        >
+    </div>
+ <!-- Menu ở giữa -->
+    <div class="header-center">
+        <a href="index.html" class="header-link">Trang chủ</a>
+        <a href="about.html" class="header-link">Giới thiệu</a>
+        <a href="contract.html" class="header-link">Liên hệ</a>
+	<a href="goiy.html" class="header-link">Gợi ý hôm nay</a>
+    </div>
+</header>
+
+
+    <section id="menu">
+            <h2>Menu Đồ Uống</h2>
+        <div class="categories">
+        <button data-category="all">Tất cả</button>
+        <button data-category="cafe">Cà phê</button>
+        <button data-category="trasua">Trà sữa</button>
+        <button data-category="nuocep">Nước ép</button>
+        <button data-category="tra">Trà</button>
+    </div>
+
+    <div id="products" class="products-container"></div>
+</section>
+
+
+    <section id="cart">
+        <h2>🛒Giỏ Hàng</h2>
+        <ul id="cart-items"></ul>
+        <p>Tổng tiền: <span id="total">0</span>₫</p>
+    </section>
+    <script src="js/script.js"></script>
+</body>
+</html>
